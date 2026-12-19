@@ -1,179 +1,51 @@
-# 🌐 Personal Portfolio – Mohammad Al Bourm
+# Mohammad Al Bourm: portfolio
 
-A modern, high‑performance **personal portfolio website** built to represent the professional identity of a **Senior Software Engineer**.  
-The project focuses on **performance, security, SEO, accessibility, and premium user experience**, making it suitable for showcasing real enterprise‑level work.
+Personal website of Mohammad Al Bourm, Senior Software Engineer and Technology Consultant.
 
----
+Live: https://mohammadahmadalbourm.github.io/my-portfolio/
 
-## 🚀 Overview
+Plain HTML, CSS and JavaScript. No framework, build step or third-party runtime code.
 
-This portfolio serves as a complete professional platform that highlights:
+## Run it locally
 
-- Technical expertise  
-- Real enterprise projects  
-- Services offered  
-- Career achievements  
-- Contact and communication channels  
+JavaScript modules need a web server, so opening `index.html` directly is not enough. From this folder, run:
 
-The design and structure aim to reflect a **strong personal brand** and attract high‑value clients and companies.
-
----
-
-## ✨ Key Features
-
-### 🎨 Modern UI/UX
-- Clean, elegant, and professional interface  
-- Smooth animations and transitions  
-- Fully responsive across all devices  
-- Interactive components and micro‑interactions  
-
----
-
-### ⚡ Performance Optimization
-- Optimized asset loading  
-- Lazy‑loaded images  
-- Preconnect & DNS‑prefetch  
-- Lightweight and fast architecture  
-
----
-
-### 🔐 Security Best Practices
-- Strong Content Security Policy (CSP)  
-- XSS protection headers  
-- Secure form handling with honeypot anti‑spam  
-- Limited and controlled external resources  
-
----
-
-### 🔍 SEO Optimization
-- Complete meta tags (Open Graph + Twitter Cards)  
-- Structured Data using Schema.org (JSON‑LD)  
-- Canonical URLs  
-- Search‑engine‑friendly structure  
-
----
-
-### 📱 Fully Responsive Layout
-- Mobile‑first approach  
-- Adaptive design for all screen sizes  
-- Built using Bootstrap 5 grid system  
-
----
-
-## 📊 Website Sections
-
-### 🧭 Hero Section
-- Professional introduction  
-- Experience highlights  
-- Clear call‑to‑action buttons  
-
-### 🛠️ Services
-- Full‑Stack Development  
-- Mobile Development (Flutter)  
-- System Architecture & API Design  
-
-### 💼 Projects
-- Real enterprise‑level projects  
-- Live demos and links  
-- Technologies used  
-- Project descriptions  
-
-### 👨‍💻 About
-- Background summary  
-- Technical journey  
-- Key strengths  
-
-### 🧠 Skills
-- Backend (.NET, APIs)  
-- Architecture (Clean Architecture, CQRS)  
-- Databases (SQL Server, MongoDB, Redis)  
-- Cloud & DevOps  
-- Security practices  
-
-### 📈 Experience Timeline
-- Career progression  
-- Achievements  
-- Impact metrics  
-
-### 📩 Contact
-- Contact form with validation  
-- WhatsApp integration  
-- Email and social links  
-
----
-
-## 💬 Additional Features
-- Floating WhatsApp button  
-- Back‑to‑top button  
-- Newsletter subscription  
-- Animated UI components  
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5  
-- CSS3 (Modular Architecture)  
-- JavaScript (Vanilla JS)  
-- Bootstrap 5  
-- Font Awesome  
-- Google Fonts  
-
----
-
-## 📁 Project Structure
-
-```
-/assets
-/css
-/js
-/config
-index.html
-manifest.json
-```
-
----
-
-## ⚙️ Setup & Usage
-
-### 1. Clone the repository
 ```bash
-git clone https://github.com/your-repo/portfolio.git
+python -m http.server 4173
 ```
 
-### 2. Open the project
-Simply open `index.html` in your browser.
+Then open http://localhost:4173. The Live Server extension in VS Code also works.
 
----
+The contact form calls the live API, whose CORS policy accepts the GitHub Pages address but not this local one. Sending from localhost therefore shows the "could not be reached" message.
 
-## 🔮 Future Enhancements
+## Structure
 
-- Backend integration (ASP.NET Core API)  
-- CMS for dynamic content  
-- Blog system  
-- Dark/Light mode toggle  
-- Analytics dashboard  
+```
+index.html            All content, metadata and structured data
+css/tokens.css        Brand colours, type, spacing, motion. Start here for design changes
+css/base.css          Element defaults and helpers
+css/components.css    Buttons, tags, header, menu, forms, footer
+css/sections.css      One block per page section
+js/main.js            Starts each feature
+js/navigation.js      Header, mobile menu, active section marker
+js/animate.js         One-time scroll animations
+js/contact.js         Contact form
+js/newsletter.js      Newsletter form
+js/api.js             API requests and error handling
+js/config.js          API address, contact email, timeout
+assets/               Brand files, font, icons, images, CV
+docs/                 Audit, brand, design system and delivery notes
+```
 
----
+## Common edits
 
-## 🎯 Purpose of This Project
+| To change | Edit |
+|---|---|
+| CV | Replace `assets/pdfs/Mohammad Al Bourm CV.pdf`, keeping the file name |
+| API address | `js/config.js` **and** the `connect-src` rule in the Content Security Policy at the top of `index.html` |
+| Project images | Add 640 px and 1280 px wide WebP files (16:10) to `assets/images/projects/` |
+| Site address | `canonical`, `og:` tags and JSON-LD in `index.html`, plus `sitemap.xml` |
 
-This portfolio demonstrates:
+## Credits
 
-- Advanced frontend engineering  
-- Performance & SEO optimization  
-- Security best practices  
-- Professional personal branding  
-
----
-
-## 👨‍💻 Author
-
-**Mohammad Al Bourm**  
-Senior Software Engineer  
-
----
-
-## 📌 License
-
-Open for personal and commercial use.
+Typeface: Sora, SIL Open Font License (`assets/fonts/OFL-Sora.txt`).

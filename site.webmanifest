@@ -1,0 +1,16 @@
+{
+    "name": "Mohammad Al Bourm",
+    "short_name": "Al Bourm",
+    "description": "Portfolio of Mohammad Al Bourm, Senior Software Engineer and Technology Consultant.",
+    "lang": "en",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "theme_color": "#0B1F3A",
+    "background_color": "#0B1F3A",
+    "icons": [
+        { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}

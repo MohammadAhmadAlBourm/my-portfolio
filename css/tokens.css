@@ -1,0 +1,83 @@
+/* Design tokens. Brand values come from the Mohammad Al Bourm Brand Kit v1.0. */
+
+@font-face {
+    font-family: "Sora";
+    src: url("../assets/fonts/sora-latin-var.woff2") format("woff2");
+    font-weight: 300 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Segoe UI/Arial scaled to Sora's width, so text does not jump when the font arrives. */
+@font-face {
+    font-family: "Sora Fallback";
+    src: local("Segoe UI"), local("Arial");
+    size-adjust: 112%;
+    ascent-override: 87%;
+    descent-override: 26%;
+    line-gap-override: 0%;
+}
+
+:root {
+    /* Official palette */
+    --mab-midnight: #0B1F3A;
+    --mab-copper: #C9773B;
+    --mab-copper-light: #E08A4C;
+    --mab-paper: #F5F1EA;
+    --mab-slate: #5B6573;
+    --mab-white: #FFFFFF;
+
+    /* Roles. Use these in components, not the palette names. */
+    --color-primary: var(--mab-midnight);
+    --color-secondary: var(--mab-slate);
+    --color-accent: var(--mab-copper);
+    --color-accent-on-dark: var(--mab-copper-light);
+    --color-background: var(--mab-white);
+    --color-surface: var(--mab-paper);
+    --color-text-primary: var(--mab-midnight);
+    --color-text-secondary: var(--mab-slate);
+    --color-text-on-dark: var(--mab-white);
+
+    /* Tints mixed from the palette */
+    --color-text-on-dark-muted: #B9BEC5; /* Paper and Midnight, 9:1 on Midnight */
+    --color-border: #D5D6D6;
+    --color-border-strong: #858D98; /* 3:1 on White, for form fields */
+    --color-border-on-dark: #34455C;
+    --color-primary-hover: #21344F;
+    --color-primary-faded: #C9CDD2;
+
+    /* Type */
+    --font: "Sora", "Sora Fallback", "Segoe UI", system-ui, sans-serif;
+    --text-display: clamp(1.75rem, 1rem + 3.6vw, 4.5rem);
+    --text-h2: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem);
+    --text-h3: clamp(1.125rem, 1.07rem + 0.25vw, 1.3125rem);
+    --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+    --text-body: 1rem;
+    --text-small: 0.875rem;
+
+    /* Space, 4px base */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-24: 6rem;
+    --space-section: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+    --gutter: clamp(1.25rem, 5vw, 5rem);
+    --container: 80rem;
+    --header-height: 4.75rem;
+
+    /* The symbol's keystone, as a reusable shape with 60 degree sides */
+    --shape-keystone: polygon(0 0, 100% 0, 60.83% 100%, 39.17% 100%);
+
+    /* Motion */
+    --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --duration-fast: 160ms;
+    --duration-medium: 320ms;
+
+    --layer-header: 10;
+    --layer-skip: 20;
+}
